@@ -1,0 +1,23 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Eldan.master.cs" Inherits="EldanHildesheim2026.Eldan" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <h3>Logo | <a href ="WelcomePage.aspx">Welcome</a> |  Prodocut  Sales | <a href="AboutMe.aspx">About me</a> | <a href="LogoutPage.aspx">Logout</a> | Account of <%=Session["fullName"] %> (<%=Session["city"] %>)</h3>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+            <hr />
+                       <h3>Copyright 2026</h3>
+              
+        </div>
+    </form>
+</body>
+</html>
