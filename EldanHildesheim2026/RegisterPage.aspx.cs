@@ -11,7 +11,8 @@ namespace EldanHildesheim2026
   {
     protected void Page_Load(object sender, EventArgs e)
     {
-      Utils.AddUser("aviv", "1234", "Aviv Aharoni", "Jerusalem");
+      // This is just for testing, you can remove it later
+      Utils.AddUser("david", "1234", "David Ben Yshay", "Jerusalem");
     }
   }
 }

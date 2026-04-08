@@ -11,7 +11,7 @@
     <form id="form1" runat="server">
         <div>
            <h1>Register</h1>
-           <a href="LoginPage.aspx">a user was added, now go back to Login</a>
+           <a href="LoginPage.aspx">a user(david) was added (password 1234), now go back to Login and try it!!!</a>
         </div>
     </form>
 </body>
